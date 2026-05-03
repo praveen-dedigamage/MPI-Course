@@ -7,15 +7,15 @@ This course teaches **MPI (Message Passing Interface)** — the gold standard fo
 
 ## Course Modules
 
-| Notebook | Topic | Key Concepts |
-|----------|-------|--------------|
-| `00_Setup.ipynb` | Environment Setup | Install MPI, verify, configure |
-| `01_Introduction_MPI.ipynb` | MPI Fundamentals | Ranks, communicators, Hello World |
-| `02_Point_to_Point.ipynb` | P2P Communication | Send/Recv, blocking, non-blocking |
-| `03_Collective_Operations.ipynb` | Collective Ops | Bcast, Scatter/Gather, Reduce |
-| `04_Advanced_MPI.ipynb` | Advanced Features | Derived types, topologies, one-sided |
-| `05_Parallel_Algorithms.ipynb` | Parallel Algorithms | Matrix multiply, Monte Carlo, sorting |
-| `06_MPI_GPU_Programming.ipynb` | MPI + Multi-GPU | CUDA+MPI, GPU assignment, GPUDirect |
+| Notebook | Topic | Key Concepts | Colab |
+|----------|-------|--------------|-------|
+| `00_Setup.ipynb` | Environment Setup | Install MPI, verify, configure | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveen-dedigamage/MPI-Course/blob/master/00_Setup.ipynb) |
+| `01_Introduction_MPI.ipynb` | MPI Fundamentals | Ranks, communicators, Hello World | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveen-dedigamage/MPI-Course/blob/master/01_Introduction_MPI.ipynb) |
+| `02_Point_to_Point.ipynb` | P2P Communication | Send/Recv, blocking, non-blocking | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveen-dedigamage/MPI-Course/blob/master/02_Point_to_Point.ipynb) |
+| `03_Collective_Operations.ipynb` | Collective Ops | Bcast, Scatter/Gather, Reduce | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveen-dedigamage/MPI-Course/blob/master/03_Collective_Operations.ipynb) |
+| `04_Advanced_MPI.ipynb` | Advanced Features | Derived types, topologies, one-sided | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveen-dedigamage/MPI-Course/blob/master/04_Advanced_MPI.ipynb) |
+| `05_Parallel_Algorithms.ipynb` | Parallel Algorithms | Matrix multiply, Monte Carlo, sorting | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveen-dedigamage/MPI-Course/blob/master/05_Parallel_Algorithms.ipynb) |
+| `06_MPI_GPU_Programming.ipynb` | MPI + Multi-GPU | CUDA+MPI, GPU assignment, GPUDirect | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/praveen-dedigamage/MPI-Course/blob/master/06_MPI_GPU_Programming.ipynb) |
 
 ---
 
